@@ -1,0 +1,59 @@
+/* tombol Deploy dan menu titik tiga di kanan atas */
+[data-testid="stHeader"] {
+    background: rgba(233, 234, 255, 0.92) !important;
+}
+
+[data-testid="stHeader"] *,
+[data-testid="stToolbar"] * {
+    color: #000000 !important;
+    fill: #000000 !important;
+}
+
+/* sidebar sedikit transparan supaya foto tetap terlihat */
+[data-testid="stSidebar"]>div:first-child {
+    background-color: rgba(20, 36, 26, 0.88) !important;
+}
+
+/* keterangan kecil (caption) di bawah kotak */
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] * {
+    color: #f8f7f6 !important;
+    font-weight: 600;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+/* beri latar gelap transparan supaya tulisan jelas di atas foto */
+[data-testid="stCaptionContainer"] {
+    background: rgba(10, 18, 13, 0.75);
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+
+/* keterangan kelompok di sidebar */
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"],
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] * {
+    color: #D4A017 !important;
+}
+
+/* judul dan label di atas foto */
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp label {
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+/* kotak nama bahasa ala Google Translate */
+.kotak-bahasa {
+    background: rgba(255, 255, 255, 0.95);
+    color: #1a1a8c;
+    border: 1px solid #d0d0d0;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-weight: 600;
+    text-align: left;
+}
+.kotak-bahasa::after {
+    content: "▾";
+    float: right;
+    color: #1a1a8c;
+}
